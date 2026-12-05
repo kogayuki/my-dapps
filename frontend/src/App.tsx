@@ -4,6 +4,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { wagmiConfig } from "@/config/wagmi";
 import { Home } from "@/pages/Home";
 import { Dashboard } from "@/pages/Dashboard";
+import { Yield } from "@/pages/Yield";
 
 const queryClient = new QueryClient();
 
@@ -15,6 +16,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/yield" element={<Yield />} />
           </Routes>
         </BrowserRouter>
       </QueryClientProvider>

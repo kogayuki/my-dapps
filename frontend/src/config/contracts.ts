@@ -55,7 +55,7 @@ export const ERC20_ABI = [
       { name: "owner", type: "address" },
       { name: "spender", type: "address" },
     ],
-    outputs: [{ name: "", type: "bool" }],
+    outputs: [{ name: "", type: "uint256" }],
   },
   {
     name: "decimals",
